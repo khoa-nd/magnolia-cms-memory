@@ -1,0 +1,10 @@
+artifacts:
+  - group_id: "info.magnolia"
+    artifact_id: "magnolia-core"
+    version: "6.4.3"
+  - group_id: "info.magnolia"
+    artifact_id: "magnolia-rendering"
+    version: "6.4.3"
+  - group_id: "info.magnolia"
+    artifact_id: "magnolia-templating"
+    version: "6.4.3"

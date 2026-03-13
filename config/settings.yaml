@@ -1,0 +1,19 @@
+docs:
+  base_url: "https://docs.magnolia-cms.com/"
+  allowed_domains:
+    - "docs.magnolia-cms.com"
+  start_paths:
+    - "/"
+  output_dir: "knowledge/docs"
+  raw_html_dir: "data/crawled_html"
+  max_pages: 100
+  request_timeout_seconds: 20
+
+artifacts:
+  repository_url: "https://nexus.magnolia-cms.com/repository/public"
+  output_dir: "artifacts/jars"
+  unpack_dir: "artifacts/unpacked"
+  decompile_dir: "artifacts/decompiled"
+  knowledge_dir: "knowledge/modules"
+  manifest_dir: "data/manifests"
+  request_timeout_seconds: 60
